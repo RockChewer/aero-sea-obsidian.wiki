@@ -1,0 +1,17 @@
+Newest first. Each version's files are on the [releases page](https://github.com/RockChewer/aero-sea-obsidian/releases).
+
+## 1.0.0
+
+First release. A glossy glass-and-water theme: light mode is sky and bubbles, dark mode is underwater. Requires Obsidian 1.15 or newer.
+
+**Includes**
+- Frosted glass sidebars, tab bar and popups over a drawn wallpaper, with each note as a clear pane
+- Gel buttons and window buttons, bubble radio buttons, glossy toggles, sliders, progress bars and glass scrollbars
+- Glossy file-type icons in the file list, an open folder for expanded folders, and glossy sidebar and ribbon icons
+- Callouts as small glass windows, with orb icons for info, question, warning and danger
+- Code blocks as glass windows with a glossy top strip; photo frames for images
+- A soft glow on everything you can click
+- A full-width glass status bar
+- iPhone and iPad styling built in
+- Styling for 16 community plugins (see the wiki's Plugin support page)
+- Style Settings options: turn off the file-type icons, the glossy sidebar and ribbon icons, or the code windows, and choose glass, thin or no image frames
