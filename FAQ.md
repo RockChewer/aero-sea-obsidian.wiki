@@ -14,7 +14,7 @@ Refresh your themes in settings, or close and re-open Obsidian. On a phone with 
 Yes. iPhone and iPad styling is built in. Android should work too but hasn't been tested.
 
 **Which systems has it been tested on?**
-Linux Mint and iPhone. Windows, macOS and Android should work but haven't been tested yet.
+Linux Mint, Windows 11 and iPhone. macOS and Android should work but haven't been tested yet.
 
 **A CSS snippet of mine doesn't override the theme.**
 The theme uses stronger selectors to avoid using `!important`. Adding `!important` to the line in your snippet will make it override the theme.

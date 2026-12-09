@@ -8,9 +8,22 @@
 
 ## Callouts
 
-Callouts are small glass windows with a title bar coloured by type. Some types get a shiny orb on the title bar: **info** (blue "i"), **question / help / faq** (teal "?"), **warning / caution / attention** (amber triangle) and **danger / error** (red ✕).
+Callouts are small glass windows with a title bar coloured by type. These types get a glossy icon on the title bar:
 
-![Callouts with orb icons](images/callout-icons.png)
+| Icon | Types |
+|---|---|
+| Blue orb with an "i" | info |
+| Blue clipboard | abstract, summary, tldr |
+| Glass light bulb | tip, hint, important |
+| Purple orb with a "?" | question, help, faq |
+| Purple orb with a list | example |
+| Amber triangle | warning, caution, attention |
+| Red gel square with a ✕ | failure, fail, missing |
+| Red orb with a ✕ | danger, error |
+
+Note, info, todo, tip, abstract and important share the same blue; question and example are purple.
+
+![Callouts with glossy icons, in light and dark mode](images/callout-icons.png)
 
 ## Checkboxes
 

@@ -1,5 +1,18 @@
 Newest first. Each version's files are on the [releases page](https://github.com/RockChewer/aero-sea-obsidian/releases).
 
+## 1.0.1
+
+**Added**
+- Glossy callout icons for abstract (also summary and tldr), tip (also hint and important), example, and failure (also fail and missing)
+- Tip, abstract and important callouts are now blue like note; question is purple like example (with a purple orb), so it no longer looks like warning
+
+**Fixed**
+- The white text on blue main buttons stays easy to read on hover
+- The language label on code blocks in dark mode is easier to read
+- No more thin blue lines at the ends of links and headings in editing view
+- Properties show a blue focus ring when you move through them with the keyboard
+- The close button in the Spaced Repetition decks window no longer overlaps its header
+
 ## 1.0.0
 
 First release. A glossy glass-and-water theme: light mode is sky and bubbles, dark mode is underwater. Requires Obsidian 1.15 or newer.
