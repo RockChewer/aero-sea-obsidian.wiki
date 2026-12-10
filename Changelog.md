@@ -1,5 +1,12 @@
 Newest first. Each version's files are on the [releases page](https://github.com/RockChewer/aero-sea-obsidian/releases).
 
+## 1.0.2
+
+**Fixed**
+- Kanban column titles show their left and right borders again, most noticeably in dark mode
+- On iPad, the buttons at the top right of a note no longer sit in a square box
+- The bold command name in a selected Templater suggestion is easier to read in dark mode
+
 ## 1.0.1
 
 **Added**
