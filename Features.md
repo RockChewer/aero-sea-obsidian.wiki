@@ -57,6 +57,8 @@ Glossy boxes with a tick, plus icons for these task types:
 - **Icons:** each file type in the file list has its own glossy icon (notes, HTML, PDF, images, audio, video, canvas and bases), open folders show an open folder, and the sidebar tabs and ribbon use glossy icons too. Plugin icons keep their own.
 - **Hover:** everything you can click lights up a little with a soft glow, and pressed buttons sink in.
 - **Status bar:** a full-width glass strip along the bottom, so it never covers the end of a scrollbar.
+- **Keyboard focus:** moving through settings, buttons and menus with Tab shows a blue ring in both modes.
+- **Animations:** Settings and other windows fade in and grow slightly, the Ctrl+F search bar, command palette and quick switcher drop in, menus and suggestion lists grow from their corner, page previews and tooltips fade in, and notices slide in from the right. Each takes a quarter of a second, on desktop only; closing stays instant. They are off when your system asks for reduced motion, or with the Style Settings switch below.
 
 ![Window buttons, toolbar, file list and status bar in light and dark mode](images/window.png)
 
@@ -73,6 +75,10 @@ With the [Style Settings](https://github.com/mgmeyers/obsidian-style-settings) p
 - turn off the file-type icons (every file shows the plain page icon)
 - turn off the glossy sidebar and ribbon icons (Obsidian's own line icons come back)
 - turn off the code-block window (plain rounded boxes)
+- turn off the glossy callout icons (Obsidian's own line icons in each callout's colour)
+- turn off the bubbles (the sky and water stay, without the bubble pattern)
+- use a plain background (a flat light blue or dark navy behind the glass)
+- turn off animations (everything appears at once)
 - choose image frames: glass frame with a soft glow, thin rounded edge, or no frame
 
 Without the plugin everything stays on.

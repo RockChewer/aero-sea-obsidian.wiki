@@ -1,5 +1,16 @@
 Newest first. Each version's files are on the [releases page](https://github.com/RockChewer/aero-sea-obsidian/releases).
 
+## 1.0.3
+
+**Added**
+- Opening animations: windows, the Ctrl+F search bar, the command palette and quick switcher, menus and suggestion lists, page previews, tooltips and notices fade or slide in over a quarter of a second (desktop only). Closing stays instant, and they are off when your system asks for reduced motion
+- New Style Settings switches: turn off the glossy callout icons, turn off the bubbles, plain background, and turn off animations
+
+**Fixed**
+- The close button in Settings no longer touches the scrollbar
+- The close button no longer covers the Restore button in File Recovery or the Review Mode menu in Spaced Repetition review
+- Keyboard focus rings in Settings and on buttons and menus are blue and easy to see in dark mode
+
 ## 1.0.2
 
 **Fixed**
