@@ -1,5 +1,11 @@
 Newest first. Each version's files are on the [releases page](https://github.com/RockChewer/aero-sea-obsidian/releases).
 
+## 1.0.4
+
+**Changed**
+- The vault bar at the bottom of the left sidebar has a rounded top-right corner and a thin edge, and meets the sidebar in one clean curve
+- The note card's top-right corner is rounded to match its other corners
+
 ## 1.0.3
 
 **Added**
