@@ -1,5 +1,11 @@
 Newest first. Each version's files are on the [releases page](https://github.com/RockChewer/aero-sea-obsidian/releases).
 
+## 1.0.5
+
+**Fixed**
+- List properties such as aliases have space around their text, in notes and in Bases
+- Bases table rows keep their stripe colour while you scroll
+
 ## 1.0.4
 
 **Changed**
